@@ -1,5 +1,3 @@
-# Proxenet
-
 The idea behind Proxenet is to have a fully DIY web proxy for pentest. It is a C-based proxy that allows you to interact with higher level languages for modifying on-the-fly requests/responses sent by your Web browser.
 
 It is still at a very early stage of development (but very active though), and supports plugins in the following languages:
@@ -11,33 +9,6 @@ It is still at a very early stage of development (but very active though), and s
 
 (Maybe more to come)
 
-
-## Environment setup
-
-### Compilation
-
-Best way to set up a new `proxenet` environment is as this
-
-```
-$ git clone https://github.com/hugsy/proxenet.git
-$ cd proxenet
-$ make
-```
-
-Default Makefile will compile `proxenet` without any plugin support (and hence will act as a simple relay). To enable plugins, you need to modify the Makefile setting to `1` the language you want to support.
-
-For example, editing `Makefile` like this
-```
-# PLUGINS 
-WITH_C_PLUGIN		=	0
-WITH_PYTHON_PLUGIN	=	1
-WITH_PERL_PLUGIN	=	1
-WITH_RUBY_PLUGIN	=	0
-```
-
-will enable support for Python and Perl plugins. You will need to have the correct libraries installed on your system to compile and link it properly (see Language Versions part). You might also want to disable debug output. This can be done by setting to `0` the DEBUG option in the Makefile.
-
-Then, simply type ``` make ```
 
 
 ### Usage
