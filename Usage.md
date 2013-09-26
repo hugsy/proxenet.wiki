@@ -1,4 +1,6 @@
-# To start with
+### To start with
+
+Simply invoke help !
 
 ``` 
 $ ./proxenet --help
@@ -33,7 +35,7 @@ OPTIONS:
 
 ```
 
-# Explaining Runtime
+### Explaining Runtime
 When started, `proxenet` will start initializing plugins and appending them to
 a list **if** then they are valid (filename convention and syntaxically
 valid). Then it will start looking for events.
