@@ -3,7 +3,7 @@
 List of some nice references found on about interacting high levels VM with C
 
 ## python
-
+* http://www.linuxjournal.com/article/3641
 
 ## perl
 * http://www.fourtheye.org/xs_tutorial.html
